@@ -23,11 +23,11 @@ como mensagem na tela.
 ## Estrutura
 
 ```
-ado3colisoesimpulsomomentolinear/
+ado3-colisoes/
 ├── enunciado/   enunciado_ado3.pdf
 ├── entrega/     ado3_cauacarvalhodeoliveira_pedrohenriquepatricio_joaopedromoz.py
 ├── relatorio/   relatorio_ado3.md e relatorio_ado3.pdf
-└── docs/        versão web (GitHub Pages)
+└── web/         versão web (GitHub Pages)
 ```
 
 O programa Python é dividido em cinco partes, cada uma usando só as anteriores:
@@ -38,7 +38,7 @@ O programa Python é dividido em cinco partes, cada uma usando só as anteriores
 4. Texto do painel (formatar_painel)
 5. Interface matplotlib (animação, sliders, botões e barras)
 
-A versão web em `docs/js/` usa as mesmas funções, com os mesmos nomes.
+A versão web em `web/js/` usa as mesmas funções, com os mesmos nomes.
 
 ## Como rodar o Python
 
@@ -57,6 +57,6 @@ J1 = −6,0 N·s, J2 = +6,0 N·s; Fmed = 600 N (60 N com Δt = 100 ms).
 
 ## Versão web
 
-JavaScript puro, sem dependências. Basta abrir `docs/index.html` no navegador.
+JavaScript puro, sem dependências. Basta abrir `web/index.html` no navegador.
 
-Para publicar no GitHub Pages: **Settings > Pages > Deploy from a branch > main, pasta /docs**.
+Site: https://caua2006.github.io/ado3-colisoes-fisica/ (publicado da pasta `web/` pelo workflow em `.github/workflows/pages.yml`; em Settings > Pages, a fonte é **GitHub Actions**).

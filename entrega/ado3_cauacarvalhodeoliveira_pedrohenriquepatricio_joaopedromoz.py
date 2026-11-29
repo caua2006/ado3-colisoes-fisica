@@ -358,7 +358,7 @@ class AppColisao:
     collector não apagá-los.
     """
 
-    # Paleta (a mesma da versão web, docs/estilo.css)
+    # Paleta (a mesma da versão web, web/estilo.css)
     COR_FUNDO = "#f6f5f1"
     COR_SUPERFICIE = "#ffffff"
     COR_TEXTO = "#1b1f23"
